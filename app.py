@@ -17,7 +17,7 @@ def cargar_datos(link):
     
     # Leemos los datos desde internet 
     # (Nota: agregué header=1 asumiendo que tus títulos siguen en la fila 2)
-    df = pd.read_csv(link_csv, header=1)
+    df = pd.read_csv(link_csv, header=3)
     
     # Asegurar que los nombres de las columnas sean texto
     df.columns = [str(col).strip() for col in df.columns]
